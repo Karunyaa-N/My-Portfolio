@@ -1,0 +1,292 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f5f7fb;
+    color: #654321;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #4b3020;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    border-bottom: 3px solid burlywood;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+.logo h1 {
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: white;
+}
+
+.logo span {
+    color: white;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 0;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s;
+    position: relative;
+}
+
+nav a:hover {
+    color: burlywood;
+}
+
+nav a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background-color: burlywood;
+    bottom: -6px;
+    left: 0;
+    transition: 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+#home {
+    min-height: 450px;
+    background: linear-gradient(135deg, #654321, burlywood);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.home-content h2 {
+    font-size: 45px;
+    margin-bottom: 15px;
+    color: white;
+}
+
+.home-content p {
+    font-size: 21px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: burlywood;
+    color: #654321;
+    padding: 12px 28px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: white;
+    color: #654321;
+    transform: translateY(-3px);
+}
+
+section {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+section h2 {
+    color: #654321;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+#about {
+    background-color: white;
+}
+
+.about-text {
+    max-width: 750px;
+    margin: 0 auto 35px;
+    color: #666;
+    font-size: 17px;
+}
+
+.about-details {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.about-card {
+    background-color: #f5f7fb;
+    padding: 30px;
+    width: 300px;
+    border-radius: 10px;
+    border-bottom: 4px solid burlywood;
+    transition: 0.3s;
+}
+
+.about-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(101, 67, 33, 0.15);
+}
+
+.about-card h3 {
+    color: #654321;
+    margin-bottom: 12px;
+}
+
+#courses {
+    background-color: #f5f7fb;
+}
+
+.course-intro,
+.contact-intro {
+    color: #666;
+    margin-bottom: 35px;
+}
+
+.course-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+}
+
+.course-card {
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 10px;
+    border-left: 4px solid burlywood;
+    box-shadow: 0 4px 12px rgba(101, 67, 33, 0.08);
+    transition: 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgba(101, 67, 33, 0.15);
+}
+
+.course-card h3 {
+    color: #654321;
+    margin-bottom: 12px;
+}
+
+#contact {
+    background-color: white;
+}
+
+form {
+    background-color: #f5f7fb;
+    padding: 30px;
+    max-width: 450px;
+    width: 100%;
+    margin: auto;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(101, 67, 33, 0.10);
+    text-align: left;
+}
+
+form label {
+    display: block;
+    margin: 12px 0 5px;
+    font-weight: bold;
+    color: #654321;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 12px;
+    border: 1px solid #d2b48c;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #654321;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button {
+    background-color: #654321;
+    color: white;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: burlywood;
+    color: #654321;
+}
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 14px;
+    }
+
+    .home-content h2 {
+        font-size: 32px;
+    }
+
+    .home-content p {
+        font-size: 17px;
+    }
+
+    section {
+        padding: 50px 6%;
+    }
+
+    section h2 {
+        font-size: 27px;
+    }
+
+    .about-card {
+        width: 100%;
+    }
+}

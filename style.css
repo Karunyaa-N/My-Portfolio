@@ -1,0 +1,230 @@
+*{
+    margin:0;
+    padding:0;
+    scroll-behavior:smooth;
+}
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:white;
+    color:rgb(103, 60, 144);
+}
+a{text-decoration:none;color:inherit;}
+header{
+    background:white;
+    box-shadow:0 2px 3px rgba(88,154,211,0.5);
+    position:sticky;
+    top:0;
+}
+.navbar{
+    max-width:1150px;
+    margin:auto;
+    padding:18px 25px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+.logo{
+    font-size:24px;
+    font-weight:bold;
+    color:rgb(54, 4, 100);
+}
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap:30px
+}
+.nav-links a{
+    font-size:15px;
+    font-weight:600;
+    transition:color 0.3s;
+}
+.nav-links a:hover{
+    color:rgb(100, 100, 252)
+}
+.hero{
+    max-width:1150px;
+    margin:auto;
+    padding: 100px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap:40px;
+    min-height:400px;
+}
+.hero-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid rgb(174, 209, 249);
+    box-shadow: 0 5px 20px rgba(58, 25, 25, 0.3);
+}
+.hero_content{max-width:600px;}
+.eyebrow{
+    color: blue;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom:20px;
+}
+.hero h1{font-size: 52px;line-height: 1.2;margin-bottom: 15px;}
+.hero h1 span{color:blue;}
+.hero h2{font-size:25px;color:rgb(58, 58, 223);margin-bottom:20px;}
+.hero h2{font-size:25px;color: rgb(58, 58, 223);font-size: 17px;max-width: 480px;}
+.hero-buttons{
+    display:flex;
+    gap:15px;
+    margin-top: 30px;
+}
+.btn{
+    display: inline-block; padding; 13px 24px;
+    border-radius: 6px;
+    border: 2px blue;
+    font-size: 15px;
+    font-weight:bold;
+    cursor:pointer;
+    transition: 0.3s;
+}
+.primary-btn{background:blue;color:white;}
+.primary-btn:hover{background: blueviolet;}
+.section{padding:85px 25px;max-width: 1150px; margin:auto;}
+.section-heading{
+    text-align:center;
+    margin-bottom: 50px;
+}
+.section-heading p{
+    color: blue;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+.section-heading h2{
+    font-size: 36px;
+    margin:8px;
+}
+.about-content{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+.about-card,.about-details{
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow:0 5px 20px rgba(58, 25,25, 0.5);
+}
+.about-card h3{
+    font-size: 23px;
+    margin-bottom:15px;
+}
+.about-card p{
+    color:rgb(10, 57, 57);
+    margin-bottom:15px ;
+}
+.details{
+    padding: 12px 0;
+    border-bottom: 1px solid rgb(73, 65, 65);
+    display: flex;
+    justify-content: space-between;
+    gap:12px;
+}
+.detail span{
+    color: rgb(69, 67, 66);
+    text-align: right;
+}
+.skills-section{
+    background: white;
+    max-width: 100%;
+}
+.skills-container{
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns:repeat(4,1fr);
+    gap: 20px;
+}
+.skill-card{
+    background:rgb(174, 209, 249);
+    padding: 30px 15px;
+    text-align: center;
+    /* border-radius: 10px; */
+    transition: 0.3s;
+}
+.skill-card:hover{
+    box-shadow: 0 10px 25px rgba(61, 32, 32,0.5);
+}
+.skill-card h3{
+    margin-bottom: 8px;
+
+}
+.skill-card p{
+    color: rgb(33, 32, 32);
+    font-size: 14px;
+}
+
+.projects-container{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 22px;
+}
+
+.project-card{
+    background: lightblue;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(49, 46, 0.5);
+    transition: 0.3s;
+}
+
+.project-card:hover{
+    background: rgb(123, 123, 209);
+}
+
+.project-number{
+    font-size: 35px;
+    font-weight: bold;
+    color: blue;
+    margin-bottom: 15px;
+}
+.project-card h3{
+    margin-bottom: 12px;
+}
+.project-card p{
+    color: rgb(222, 154, 154);
+}
+.project-tech{
+color: blue;
+font-size: 12 px;
+font-weight: bold;
+}
+
+.contact-section{
+    background: white;
+    max-width: 100%;
+}
+
+.contact-form{
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-form label{
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.contact-form input, .contact-form textarea{
+    width: 100%;
+    padding: 15px;
+    border: 1px solid lightblue;
+    font-size: 15px;
+}

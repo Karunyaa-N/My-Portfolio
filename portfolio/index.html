@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2>My Portfolio</h2>
+
+            <ul id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="menuBtn">☰</button>
+        </nav>
+    </header>
+
+    <section class="home" id="home">
+
+        <div class="home-text">
+            <p>Hello, I'm</p>
+            <h1>Karunyaa</h1>
+            <h3>Web Developer</h3>
+
+            <p class="description">
+                I am a Computer Science Engineering student
+                interested in web development. I enjoy learning
+                new technologies and creating simple and useful
+                websites.
+            </p>
+
+            <a href="#projects" class="btn">View My Projects</a>
+        </div>
+
+        <div class="home-image">
+    <img src="./image/profile.png">
+</div>
+
+    </section>
+
+    <section id="about" class="section">
+
+        <h2>About Me</h2>
+
+        <div class="about-content">
+
+            <p>
+                Hello! My name is Karunyaa. I am pursuing
+                B.E. Computer Science and Engineering.
+                I am interested in learning web development
+                and improving my programming skills.
+            </p>
+
+            <p>
+                I have basic knowledge of HTML, CSS,
+                JavaScript and Python. I like developing
+                websites and exploring new technologies.
+                As a fresher, I am looking forward to
+                gaining practical experience.
+            </p>
+
+            <div class="personal-details">
+                <p><strong>Name:</strong> Karunyaa</p>
+                <p><strong>Education:</strong> B.E CSE</p>
+                <p><strong>Location:</strong> Karaikudi</p>
+                <p><strong>Email:</strong> karunyaa@gmail.com</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="skills" class="section">
+
+        <h2>My Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="skill">
+                <h3>HTML</h3>
+                <p>Creating website structure.</p>
+            </div>
+
+            <div class="skill">
+                <h3>CSS</h3>
+                <p>Designing and styling websites.</p>
+            </div>
+
+            <div class="skill">
+                <h3>JavaScript</h3>
+                <p>Adding functionality to websites.</p>
+            </div>
+
+            <div class="skill">
+                <h3>Python</h3>
+                <p>Basic programming knowledge.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="projects" class="section">
+
+        <h2>My Projects</h2>
+
+        <div class="projects-container">
+
+            <div class="project">
+                <h3>Personal Portfolio Website</h3>
+                <p>
+                    Developed a personal portfolio website
+                    using HTML and CSS to display my profile,
+                    skills and projects.
+                </p>
+                <p class="technology">HTML | CSS | JavaScript</p>
+            </div>
+
+            <div class="project">
+                <h3>Calculator</h3>
+                <p>
+                    Created a simple calculator that performs
+                    basic arithmetic operations using JavaScript.
+                </p>
+                <p class="technology">HTML | CSS | JavaScript</p>
+            </div>
+
+            <div class="project">
+                <h3>To-Do List</h3>
+                <p>
+                    Developed a simple task management
+                    application to add and delete daily tasks.
+                </p>
+                <p class="technology">HTML | CSS | JavaScript</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="contact" class="section">
+
+        <h2>Contact Me</h2>
+
+        <div class="contact-container">
+
+            <p>If you would like to contact me, please use the form below.</p>
+
+            <form id="contactForm">
+
+                <input type="text" id="name"
+                    placeholder="Enter your name" required>
+
+                <input type="email" id="email"
+                    placeholder="Enter your email" required>
+
+                <textarea id="message"
+                    placeholder="Enter your message"
+                    rows="5" required></textarea>
+
+                <button type="submit" class="btn">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
