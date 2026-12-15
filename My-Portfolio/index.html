@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">My Portfolio</a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">Hello, Welcome to my Portfolio</p>
+                <h1>Hi, I'm Karunyaa</h1>
+                <h2>I'm a web developer</h2>
+                <p class="hero-description">I create an website</p>
+                <div class=""hero-buttons">
+                <a href="#projects" class=""btn primary-btn">My work</a>
+                <a href="#projects" class=""btn primary-btn">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="image/profile.png" alt="profile" class="profile-img">
+            </div>
+        </section>
+    </main>
+<section class="section" id="about">
+    <div class="section-heading">
+        <p>GET TO KNOW ME</p>
+        <h2>About Me</h2>
+    </div>
+    <div class="about-content">
+        <article class="about-card">
+            <h3> Who Am I?</h3>
+            <p>Hello! I am a Passionate web developer interseted in creating mordern and user friendly websites</p>
+            <p>I enjoy learning</p>
+        </article>
+  
+    <div class="about-details">
+        <div class="details"><strong>Name:</strong><span>Karunyaa</span></div>
+        <div class="details"><strong>Education:</strong><span>B.E, Cse</span></div>
+        <div class="details"><strong>Location:</strong><span>Karaikudi</span></div>
+        <div class="details"><strong>Email:</strong><span>karunyaa@gmail.com</span></div>
+    </div>
+      </div>
+</section>
+
+<section class="section skills-section" id="skills">
+
+          <div class="section-heading">
+             <p>MY TECHNICAL KNOWLEDGE</p>
+             <h2>My Skills</h2>
+
+          </div>
+
+          <div class="skills-container">
+            <article class="skill-card"><h3>HTML</h3><p>Website Structure</p></article>
+            <article class="skill-card"><h3>CSS</h3><p>Website Styling</p></article>
+            <article class="skill-card"><h3>JS</h3><p>Website Functionality</p></article>
+            <article class="skill-card"><h3>Python</h3><p>Website Backend</p></article>
+          </div>
+          
+       </section>
+ <section class="section" id="projects">
+         <div class="section-heading">
+             <p>WHAT I HAVE BUILT</p>
+             <h2>My Projects</h2>
+         </div>
+
+         <div class="projects-container">
+            <article class="project-card"><div class="project-number">01</div><h3>Portfolio Website</h3><p>A personal portfolio website created using HTML,CSS ad JS</p><span class="project-tech">HTML . CSS . JavaScript</span></article>
+            <article class="project-card"><div class="project-number">02</div><h3>Portfolio Website</h3><p>A personal portfolio website created using HTML,CSS ad JS</p><span class="project-tech">HTML . CSS . JavaScript</span></article>
+            <article class="project-card"><div class="project-number">03</div><h3>Portfolio Website</h3><p>A personal portfolio website created using HTML,CSS ad JS</p><span class="project-tech">HTML . CSS . JavaScript</span></article>
+         </div>
+
+       </section>
+<section class="section contact-section" id="contact">
+    <div class="section-heading">
+        <p>LET's CONNECT</p>
+        <h2>Contac me</h2>
+    </div>
+    <form class="contact-form" id="contactForm">
+    <label for="name">Your name</label>
+    <input type="text" id="name" placeholder="Enter your name" required>
+    <label for="email">Your email</label>
+    <input type="email" id="email" placeholder="Enter your email" required>
+    <label for="message">Your Message</label>
+    <textarea id="message" placeholder="Enter your message" rows="5"required></textarea>
+    <button type="submit" class="btn primary-btn">send msg</button>
+</form>
+</section>
+</body>
+</html>
